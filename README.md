@@ -27,10 +27,3 @@ Desc : 최종 산출물을 지도 위에 출력해서 비교하는 웹페이지,
 Tools : Javascript, Leaflet, Tailwindcss
 
 <br>
-
-## TanzaniaViewerJava_2026
-Project : 탄자니아 해양수산 위성 활용센터 설립 지원 <br>
-Desc : 최종 산출물을 지도 위에 출력해서 비교하는 웹페이지, 실제 배포파일을 만들기 위한 Java 프로젝트 <br>
-Tools : Java, Leaflet, Tailwindcss
-
-<br>
