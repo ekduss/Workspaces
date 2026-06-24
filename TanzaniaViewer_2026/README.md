@@ -1,3 +1,13 @@
+### node_modules gitignore 처리
+
+<br>
+
+```bash
+npm install
+```
+
+<br>
+
 ### tailwindcss 적용 방법
 
 <br>
