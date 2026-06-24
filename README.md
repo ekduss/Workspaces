@@ -14,3 +14,9 @@ Desc : JupyterHub 환경에서 Datacube를 활용한 위성 데이터 조회, �
 Tools : Docker compose, python, jupyter, postgresql
 
 <br>
+
+## AirflowProj_2026 (PoC)
+Desc : 프로젝트 적용을 위한 Airflow 프로토타입 예제 모음 <br>
+Tools : Docker compose, python, Airflow3.2
+
+<br>

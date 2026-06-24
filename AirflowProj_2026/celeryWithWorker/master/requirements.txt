@@ -1,0 +1,7 @@
+apache-airflow-providers-common-compat
+apache-airflow-providers-papermill
+apache-airflow-providers-ssh
+apache-airflow-providers-http
+apache-airflow-providers-amazon
+paramiko
+sshtunnel

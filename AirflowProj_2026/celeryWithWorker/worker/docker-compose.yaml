@@ -1,0 +1,22 @@
+services:
+  worker:
+    image: apache/airflow:3.2.1
+    container_name: ${WORKER_NAME}
+    hostname: ${WORKER_NAME}
+    command: celery worker
+    ports:
+    - "8793:8793"
+    restart: no
+    environment:
+      AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@${CELERY_DATABASE_ENDPOINT}/airflow
+      AIRFLOW__CELERY__RESULT_BACKEND: db+postgresql+psycopg2://airflow:airflow@${CELERY_DATABASE_ENDPOINT}/airflow
+      AIRFLOW__CELERY__BROKER_URL: redis://:@${CELERY_REDIS_ENDPOINT}/0
+      AIRFLOW__CORE__EXECUTION_API_SERVER_URL: http://${API_EXECUTION_ENDPOINT}/execution/
+      AIRFLOW__API__SECRET_KEY: "${API_SECRET_KEY}"
+      AIRFLOW__CELERY__WORKER_CONCURRENCY: 1
+    user: "${AIRFLOW_UID:-50000}:0"
+    volumes:
+    - ${SHARED_DIR:-.}/dags:/opt/airflow/dags
+    - ${SHARED_DIR:-.}/logs:/opt/airflow/logs
+    - /home/ubuntu/tanzania:/opt/airflow/tanzania
