@@ -20,3 +20,10 @@ Desc : 프로젝트 적용을 위한 Airflow 프로토타입 예제 모음 <br>
 Tools : Docker compose, python, Airflow3.2
 
 <br>
+
+## TanzaniaViewer_2026
+Project : 탄자니아 해양수산 위성 활용센터 설립 지원 <br>
+Desc : 최종 산출물을 지도 위에 출력해서 비교하는 웹페이지 <br>
+Tools : Javascript, Leaflet, Tailwindcss
+
+<br>

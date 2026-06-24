@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "cssesc": "^3.0.0"
+  }
+}
