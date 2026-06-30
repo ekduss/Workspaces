@@ -1,0 +1,23 @@
+sample1:
+  default_args:
+    owner: "airflow"
+    start_date: 2026-06-30
+  schedule: None
+  catchup: false
+
+  tasks:
+    t_start:
+      operator: airflow.providers.standard.operators.bash.BashOperator
+      bash_command: "echo 'start'"
+
+    t_run:
+      operator: airflow.providers.ssh.operators.ssh.SSHOperator
+      ssh_conn_id: 'server_102'
+      command: 'ls -al'
+      do_xcom_push: false
+      dependencies: [t_start]
+
+    t_end:
+      operator: airflow.providers.standard.operators.bash.BashOperator
+      bash_command: "echo 'end'"
+      dependencies: [t_run]
