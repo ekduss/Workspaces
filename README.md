@@ -27,3 +27,10 @@ Desc : 최종 산출물을 지도 위에 출력해서 비교하는 웹페이지,
 Tools : Javascript, Leaflet, Tailwindcss
 
 <br>
+
+## GEMSDSS_2026
+Project : 정지궤도 환경위성 자료 생산 및 서비스 시스템 기능 고도화 <br>
+Desc : Airflow UI는 백엔드로 분리하고, 웹페이지 API를 통해서만 DAG 실행이 가능하도록 구성 (demo) <br>
+Tools : Docker compose, python, Airflow3.2
+
+<br>
