@@ -14,6 +14,11 @@ RUN python3 -m pip install --no-cache-dir \
     psycopg2-binary \
     botocore \
     odc-ui \
+    folium \
+    geopandas \
+    pystac_client \
+    matplotlib \
+    mapclassify \
 
 RUN npm cache verify \
     && npm install -g n \

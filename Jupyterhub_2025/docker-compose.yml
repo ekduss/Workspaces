@@ -38,6 +38,7 @@ services:
     volumes:
       - "./volume/jupyterhub:/volume/jupyterhub"
       - "./jupyterhub_config.py:/srv/jupyterhub/jupyterhub_config.py"
+      - "./volume/notebook:/home"
     ports:
       - "8000:8000"
     depends_on:
