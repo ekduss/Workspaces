@@ -2,6 +2,12 @@
 
 <br>
 
+## BinToPng_2026 (PoC)
+Desc : binary 파일을 png 이미지 파일로 생성 <br>
+Tools : python
+
+<br>
+
 ## Dagfactory_2026 (PoC)
 Desc : yaml 형태의 dag 생성 및 실행 <br>
 Tools : Docker compose, python, Airflow3.2, yaml
