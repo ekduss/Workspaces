@@ -2,6 +2,12 @@
 
 <br>
 
+## NcToOther_2026 (PoC)
+Desc : Netcdf 파일에서 variables 추출하여 GeoTIFF 파일과 CSV 파일 생성 <br>
+Tools : python
+
+<br>
+
 ## BinToPng_2026 (PoC)
 Desc : binary 파일을 png 이미지 파일로 생성 <br>
 Tools : python
