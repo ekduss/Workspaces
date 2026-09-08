@@ -26,14 +26,11 @@ function getTafiriMenu(){
                 </a></li>
             </ul>
         </nav>`
-        // <div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_single">단일 이미지</div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_compare_sst">SST 비교</div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_compare_chl">Chl-A 비교</div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_one_day">동일 날짜 비교</div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_time_slider">7일 비교</div>
-        //     <div class="overflow-hidden text-sm rounded-2xl border border-gray-200 bg-white p-3 my-2 hover:font-bold" id="Main_chart">월별 통계</div>
-        // </div>
+
+        // ace editor example
+        // <li><a class="button-label" href="./page_gee.html" id="Main_gee">
+        //     <i class="bi bi-calendar3"></i><span>gee</span>
+        // </a></li>
         return menuDiv
     }
     customMenu.addTo(map)
@@ -44,20 +41,4 @@ function getTafiriMenu(){
 }
 
 $(document).ready(function () {
-    let pathName = window.location.pathname;
-    pathName = pathName.replace('/', '');
-    console.log(pathName)
-
-    if (pathName === "")
-        document.getElementById("Main_single").className="button-label-active";
-    else
-        document.getElementById(pathName).className="button-label-active"
-        // document.getElementById(pathName).classList.toggle('bg-gray-300');
-
-    // $("#Main_single").click(function(){location.replace("Main_single")})
-    // $("#Main_compare_sst").click(function(){location.replace("Main_compare_sst")})
-    // $("#Main_compare_chl").click(function(){location.replace("Main_compare_chl")})
-    // $("#Main_one_day").click(function(){location.replace("Main_one_day")})
-    // $("#Main_time_slider").click(function(){location.replace("Main_time_slider")})
-    // $("#Main_chart").click(function(){location.replace("Main_chart")})
 })
