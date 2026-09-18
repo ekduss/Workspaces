@@ -1,0 +1,15 @@
+sample1:
+  default_args:
+    start_date: 2026-08-12T00:00
+  schedule: None
+  tasks:
+    t_start:
+      operator: airflow.providers.standard.operators.bash.BashOperator
+      bash_command: ls
+      dependencies: []
+    t_run:
+      operator: airflow.providers.ssh.operators.ssh.SSHOperator
+      ssh_conn_id: server_102
+      command: pwd
+      dependencies:
+      - t_start

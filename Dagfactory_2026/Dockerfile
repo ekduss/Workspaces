@@ -23,6 +23,11 @@ RUN set -eux;\
  && apt-get clean \
  && rm -rf /var/lib/apt/lists/*
 
+RUN mkdir -p /home/airflow/.ssh && \
+    touch /home/airflow/.ssh/known_hosts && \
+    chown -R airflow:root /home/airflow/.ssh && \
+    chmod 700 /home/airflow/.ssh && \
+    chmod 600 /home/airflow/.ssh/known_hosts
 
 USER airflow
 RUN pip install --upgrade pip
